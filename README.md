@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Jinu Ashiran
 
-<!--
-**ja5622-coder/ja5622-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Second-year B.Tech student in Computer Science and Engineering (AI/ML) at SRM Institute of Science and Technology.
 
-Here are some ideas to get you started:
+## What I'm working on
+- Practising data structures and algorithms in Python on LeetCode and HackerRank
+- Learning SQL and revising core CS subjects (OOP, operating systems)
+- Planning my first full-stack project and an AI/ML project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python (main), C, C++, Java, Git and GitHub
+
+## Achievements
+- First prize, Code-Math Clash coding competition
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/jinu-ashiran-0063042a3
+- Email: jinuash126@gmail.com
+
