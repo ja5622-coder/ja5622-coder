@@ -52,25 +52,54 @@ I enjoy exploring new technologies, improving my programming skills and understa
 
 ---
 
+
 ## ⚡ TECHNOLOGY STACK
 
-### Programming Languages
+### 💻 Programming Languages
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark" />
 
 </div>
 
-### Tools & Technologies
+### 🛠️ Development Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,html,css,js&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
 </div>
 
 ---
+
+## 🧠 CORE COMPUTER SCIENCE KNOWLEDGE
+
+<div align="center">
+
+| Subject | Institution |
+|:---|:---|
+| Python Programming | SRMIST |
+| Data Structures | SRMIST |
+| Algorithms | SRMIST |
+| Operating Systems | SRMIST |
+| Object-Oriented Programming (OOP) | SRMIST |
+| Java Programming | SRMIST |
+| C Programming | SRMIST |
+| Computer Science | SRMIST |
+
+</div>
+
+---
+
+### 🎓 ACADEMIC BACKGROUND
+
+**SRM Institute of Science and Technology (SRMIST)**
+
+Artificial Intelligence & Machine Learning
+
+Currently strengthening my programming fundamentals and computer science knowledge while exploring AI/ML technologies.
+
 
 ## 🧠 CURRENT MISSION
 
