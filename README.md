@@ -35,7 +35,7 @@ interests:
   - Emerging Technologies
 currently_learning:
   - Python
-  - C++
+  - C
   - AI/ML Fundamentals
 goal: Learn, Build and Innovate
 ```
